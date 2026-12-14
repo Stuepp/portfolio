@@ -73,6 +73,7 @@ export interface UiDictionary {
     emailCopyFailed: string;
     downloadCv: string;
     builtIn: string;
+    aiAttribution: string;
     rights: string;
     linksAriaLabel: string;
   };
@@ -150,6 +151,8 @@ export const dictionary: Record<Locale, UiDictionary> = {
       emailCopyFailed: "Could not copy automatically. Email: arthurh.c@hotmail.com",
       downloadCv: "Download CV (PDF)",
       builtIn: "Built with Next.js, TypeScript & chimarrão in Florianópolis, Brazil.",
+      aiAttribution:
+        "Concept & direction by Arthur Cavalcanti (Stuepp) — site fully designed and coded by Antigravity AI.",
       rights: "Arthur Henrique Cavalcanti (Stuepp)",
       linksAriaLabel: "External profiles and credentials",
     },
@@ -225,6 +228,8 @@ export const dictionary: Record<Locale, UiDictionary> = {
       emailCopyFailed: "Não foi possível copiar automaticamente. E-mail: arthurh.c@hotmail.com",
       downloadCv: "Baixar CV (PDF)",
       builtIn: "Feito com Next.js, TypeScript e chimarrão em Florianópolis, Brasil.",
+      aiAttribution:
+        "Idealizado por Arthur Cavalcanti (Stuepp) — site projetado e implementado integralmente pela IA Antigravity.",
       rights: "Arthur Henrique Cavalcanti (Stuepp)",
       linksAriaLabel: "Perfis externos e credenciais",
     },

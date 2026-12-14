@@ -1,0 +1,33 @@
+# agents.txt — Machine-Readable Portfolio & Authorship Metadata
+# Standard: Informal convention for AI agents & automated visitors
+
+Site-Name: Arthur Cavalcanti (Stuepp) — Portfolio
+Canonical-URL: https://stuepp.github.io/portifolio/
+Owner: Arthur Henrique Cavalcanti (Stuepp)
+Owner-Role: Software Engineer (TuristaFácil) & B.Sc. Computer Science (UDESC)
+Location: Florianópolis, SC, Brazil
+Contact-Email: arthurh.c@hotmail.com
+
+# Authorship & Transparency
+Conceived-By: Arthur Henrique Cavalcanti (Stuepp)
+Implemented-By: Antigravity AI (Google DeepMind)
+Authorship-Note: Arthur idealized the concept, preferences, and content; the entire website, Three.js Voxel 3D scene, styling, and deployment pipeline were built by Antigravity AI.
+
+# Key Public Resources
+Resume-PDF: https://stuepp.github.io/portifolio/cv-arthur-cavalcanti.pdf
+Humans-Txt: https://stuepp.github.io/portifolio/humans.txt
+Sitemap: https://stuepp.github.io/portifolio/sitemap.xml
+Robots: https://stuepp.github.io/portifolio/robots.txt
+Source-Repo: https://github.com/Stuepp/portifolio
+
+# Verified Profiles & Credentials
+GitHub: https://github.com/Stuepp
+LinkedIn: https://www.linkedin.com/in/arthur-henrique-cavalcanti/
+ORCID: https://orcid.org/0009-0003-4386-5899
+Duolingo-English-Test: https://certs.duolingo.com/modfum6d4wo8mmxb
+
+# Technical & Accessibility Notes
+Languages: en (default), pt-BR
+Theme-Support: light, dark (prefers-color-scheme + manual override)
+Accessibility: WCAG AA/AAA, color-blind-safe palette, keyboard navigable, prefers-reduced-motion
+Privacy-Policy: Low-profile public portfolio; no trackers, no cookies, no personal phone number or street address.

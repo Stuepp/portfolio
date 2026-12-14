@@ -1,0 +1,20 @@
+/* TEAM */
+  Concept, Direction & Content: Arthur Henrique Cavalcanti (Stuepp)
+  Role: Software Engineer
+  Location: Florianópolis, SC, Brazil
+  GitHub: https://github.com/Stuepp
+  LinkedIn: https://www.linkedin.com/in/arthur-henrique-cavalcanti/
+  ORCID: https://orcid.org/0009-0003-4386-5899
+
+  Implementation & Engineering: Antigravity (Google DeepMind)
+  Note: Conceived and directed by Arthur; designed, coded, and audited end-to-end by AI.
+
+/* THANKS */
+  Traditional Southern Brazilian chimarrão for keeping the coding sessions warm.
+
+/* SITE */
+  Last update: 2026-12-14
+  Language: English (default) / Portuguese (pt-BR)
+  Standards: HTML5, CSS3 (color-scheme, light-dark), WCAG AA/AAA, Color-Blind Safe
+  Stack: Next.js 16 (Static Export), TypeScript, Tailwind CSS v4, Three.js (Voxel 3D)
+  Hosting: GitHub Pages

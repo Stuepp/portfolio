@@ -20,6 +20,8 @@ export const profile = {
   fullName: "Arthur Henrique Cavalcanti",
   email: "arthurh.c@hotmail.com",
   cvPath: `${basePath}/cv-arthur-cavalcanti.pdf`,
+  humansPath: `${basePath}/humans.txt`,
+  agentsPath: `${basePath}/agents.txt`,
   location: {
     en: "Florianópolis, SC, Brazil",
     "pt-BR": "Florianópolis, SC, Brasil",

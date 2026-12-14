@@ -124,9 +124,28 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-2 border-t border-border pt-6 text-xs text-text-secondary sm:flex-row sm:items-center">
-          <p>{t.footer.builtIn}</p>
-          <p className="font-mono">© 2026 {t.footer.rights}</p>
+        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-text-secondary sm:flex-row sm:items-end">
+          <div className="space-y-1">
+            <p>{t.footer.builtIn}</p>
+            <p className="font-medium text-text-primary">{t.footer.aiAttribution}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-3 font-mono">
+            <a
+              href={profile.humansPath}
+              className="text-brand underline decoration-1 underline-offset-4 hover:text-brand-hover hover:decoration-2"
+            >
+              humans.txt
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href={profile.agentsPath}
+              className="text-brand underline decoration-1 underline-offset-4 hover:text-brand-hover hover:decoration-2"
+            >
+              agents.txt
+            </a>
+            <span aria-hidden="true">·</span>
+            <span>© 2026 {t.footer.rights}</span>
+          </div>
         </div>
       </div>
 
