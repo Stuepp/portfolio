@@ -129,7 +129,7 @@ export function Avatar3DCanvas({ sipTrigger, ariaLabel }: Avatar3DCanvasProps) {
       }
 
       // Slow, deliberate chimarrão sip animation (~2.8s):
-      // lifts cuia inward & backward so the bomba tip reaches the mouth
+      // keeps the cuia upright and brings the bomba tip cleanly to the lips without clipping
       if (sipProgressRef.current > 0) {
         sipProgressRef.current = Math.max(0, sipProgressRef.current - dt * 0.35);
         const progress = 1 - sipProgressRef.current; // 0 -> 1
@@ -144,14 +144,14 @@ export function Avatar3DCanvas({ sipTrigger, ariaLabel }: Avatar3DCanvasProps) {
         }
 
         rig.mateArm.position.set(
-          0.34 - sipArc * 0.14,
-          0.52 + sipArc * 0.29,
-          0.06 - sipArc * 0.1
+          0.34 - sipArc * 0.19,
+          0.42 + sipArc * 0.075,
+          0.08 - sipArc * 0.035
         );
-        rig.mateArm.rotation.set(-sipArc * 0.22, sipArc * 0.28, sipArc * 0.14);
-        rig.head.rotation.x = sipArc * 0.14;
+        rig.mateArm.rotation.set(0, 0, sipArc * 0.04);
+        rig.head.rotation.x = sipArc * 0.12;
       } else {
-        rig.mateArm.position.set(0.34, 0.52, 0.06);
+        rig.mateArm.position.set(0.34, 0.42, 0.08);
         rig.mateArm.rotation.set(0, 0, 0);
         rig.head.rotation.x = 0;
       }

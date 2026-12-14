@@ -302,15 +302,15 @@ function buildCharacter(root: THREE.Group): {
   addBox(rightTypingArm, [0.18, 0.18, 0.48], hoodieMat, [0.04, -0.1, 0.22], [0.35, -0.18, 0]);
   const typingHand = addBox(rightTypingArm, [0.15, 0.11, 0.16], skinMat, [0.12, -0.19, 0.48]);
 
-  // Left arm (anatomical left, +X) holding the chimarrão cuia
+  // Left arm (anatomical left, +X) holding the chimarrão cuia comfortably in front of chest
   const mateArm = new THREE.Group();
-  mateArm.position.set(0.34, 0.52, 0.06);
+  mateArm.position.set(0.34, 0.42, 0.08);
   char.add(mateArm);
-  addBox(mateArm, [0.18, 0.18, 0.42], hoodieMat, [-0.02, -0.08, 0.18], [0.2, 0.32, 0]);
+  addBox(mateArm, [0.18, 0.18, 0.42], hoodieMat, [-0.02, -0.08, 0.18], [0.22, 0.32, 0]);
   addBox(mateArm, [0.15, 0.13, 0.15], skinMat, [-0.1, -0.1, 0.38]);
 
   const mateHolder = new THREE.Group();
-  mateHolder.position.set(-0.14, -0.02, 0.42);
+  mateHolder.position.set(-0.14, -0.06, 0.44);
   mateArm.add(mateHolder);
   const steamGroup = buildChimarrao(mateHolder);
 
