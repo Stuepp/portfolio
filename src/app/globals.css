@@ -1,26 +1,320 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* Raw Light Tokens — Brasilidade + High-Contrast Color-Blind Safe */
+  --bg-light: #faf9f5;
+  --surface-light: #ffffff;
+  --surface-subtle-light: #f1f5f9;
+  --text-primary-light: #0f172a;
+  --text-secondary-light: #334155;
+  --border-light: #cbd5e1;
+  --border-strong-light: #475569;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Primary: Brazilian Deep Cobalt Blue (WCAG AAA on light) */
+  --brand-light: #0047ab;
+  --brand-hover-light: #003580;
+  --brand-on-light: #ffffff;
+  --brand-tint-light: #e6effb;
+  --brand-tint-text-light: #003580;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  /* Secondary: Brazilian Warm Gold / Amber (Blue <-> Gold axis = color-blind safe) */
+  --gold-accent-light: #d97706;
+  --gold-bg-light: #fef3c7;
+  --gold-text-light: #78350f;
+  --gold-border-light: #b45309;
+
+  /* Accent: Brazilian Emerald Green (always paired with icon + text) */
+  --emerald-accent-light: #047857;
+  --emerald-bg-light: #d1fae5;
+  --emerald-text-light: #064e3b;
+  --emerald-border-light: #047857;
+
+  /* Focus ring */
+  --focus-ring-light: #0047ab;
+
+  /* Scrollbar */
+  --scrollbar-track-light: #f1f5f9;
+  --scrollbar-thumb-light: #64748b;
+
+  /* Raw Dark Tokens — Deep Navy + Luminous Sky Cobalt + Warm Gold */
+  --bg-dark: #0b1120;
+  --surface-dark: #111b33;
+  --surface-subtle-dark: #182544;
+  --text-primary-dark: #f8fafc;
+  --text-secondary-dark: #cbd5e1;
+  --border-dark: #263554;
+  --border-strong-dark: #64748b;
+
+  --brand-dark: #60a5fa;
+  --brand-hover-dark: #93c5fd;
+  --brand-on-dark: #0b1120;
+  --brand-tint-dark: #172a4e;
+  --brand-tint-text-dark: #bfdbfe;
+
+  --gold-accent-dark: #fbbf24;
+  --gold-bg-dark: #2e2208;
+  --gold-text-dark: #fde68a;
+  --gold-border-dark: #f59e0b;
+
+  --emerald-accent-dark: #34d399;
+  --emerald-bg-dark: #062e22;
+  --emerald-text-dark: #6ee7b7;
+  --emerald-border-dark: #34d399;
+
+  --focus-ring-dark: #fbbf24;
+
+  --scrollbar-track-dark: #0b1120;
+  --scrollbar-thumb-dark: #64748b;
+
+  /* Active Semantic Tokens — Light default + prefers-color-scheme fallback */
+  --bg: var(--bg-light);
+  --surface: var(--surface-light);
+  --surface-subtle: var(--surface-subtle-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --border: var(--border-light);
+  --border-strong: var(--border-strong-light);
+
+  --brand: var(--brand-light);
+  --brand-hover: var(--brand-hover-light);
+  --brand-on: var(--brand-on-light);
+  --brand-tint: var(--brand-tint-light);
+  --brand-tint-text: var(--brand-tint-text-light);
+
+  --gold-accent: var(--gold-accent-light);
+  --gold-bg: var(--gold-bg-light);
+  --gold-text: var(--gold-text-light);
+  --gold-border: var(--gold-border-light);
+
+  --emerald-accent: var(--emerald-accent-light);
+  --emerald-bg: var(--emerald-bg-light);
+  --emerald-text: var(--emerald-text-light);
+  --emerald-border: var(--emerald-border-light);
+
+  --focus-ring: var(--focus-ring-light);
+  --scrollbar-track: var(--scrollbar-track-light);
+  --scrollbar-thumb: var(--scrollbar-thumb-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg: var(--bg-dark);
+    --surface: var(--surface-dark);
+    --surface-subtle: var(--surface-subtle-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --border: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+
+    --brand: var(--brand-dark);
+    --brand-hover: var(--brand-hover-dark);
+    --brand-on: var(--brand-on-dark);
+    --brand-tint: var(--brand-tint-dark);
+    --brand-tint-text: var(--brand-tint-text-dark);
+
+    --gold-accent: var(--gold-accent-dark);
+    --gold-bg: var(--gold-bg-dark);
+    --gold-text: var(--gold-text-dark);
+    --gold-border: var(--gold-border-dark);
+
+    --emerald-accent: var(--emerald-accent-dark);
+    --emerald-bg: var(--emerald-bg-dark);
+    --emerald-text: var(--emerald-text-dark);
+    --emerald-border: var(--emerald-border-dark);
+
+    --focus-ring: var(--focus-ring-dark);
+    --scrollbar-track: var(--scrollbar-track-dark);
+    --scrollbar-thumb: var(--scrollbar-thumb-dark);
+  }
+
+  /* Modern light-dark() driven by color-scheme */
+  @supports (color: light-dark(white, black)) {
+    --bg: light-dark(var(--bg-light), var(--bg-dark));
+    --surface: light-dark(var(--surface-light), var(--surface-dark));
+    --surface-subtle: light-dark(var(--surface-subtle-light), var(--surface-subtle-dark));
+    --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+
+    --brand: light-dark(var(--brand-light), var(--brand-dark));
+    --brand-hover: light-dark(var(--brand-hover-light), var(--brand-hover-dark));
+    --brand-on: light-dark(var(--brand-on-light), var(--brand-on-dark));
+    --brand-tint: light-dark(var(--brand-tint-light), var(--brand-tint-dark));
+    --brand-tint-text: light-dark(var(--brand-tint-text-light), var(--brand-tint-text-dark));
+
+    --gold-accent: light-dark(var(--gold-accent-light), var(--gold-accent-dark));
+    --gold-bg: light-dark(var(--gold-bg-light), var(--gold-bg-dark));
+    --gold-text: light-dark(var(--gold-text-light), var(--gold-text-dark));
+    --gold-border: light-dark(var(--gold-border-light), var(--gold-border-dark));
+
+    --emerald-accent: light-dark(var(--emerald-accent-light), var(--emerald-accent-dark));
+    --emerald-bg: light-dark(var(--emerald-bg-light), var(--emerald-bg-dark));
+    --emerald-text: light-dark(var(--emerald-text-light), var(--emerald-text-dark));
+    --emerald-border: light-dark(var(--emerald-border-light), var(--emerald-border-dark));
+
+    --focus-ring: light-dark(var(--focus-ring-light), var(--focus-ring-dark));
+    --scrollbar-track: light-dark(var(--scrollbar-track-light), var(--scrollbar-track-dark));
+    --scrollbar-thumb: light-dark(var(--scrollbar-thumb-light), var(--scrollbar-thumb-dark));
+  }
+
+  /* Native browser UI theming + meta override reflection */
+  color-scheme: light dark;
+  accent-color: var(--brand);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
   }
 }
 
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-on: var(--brand-on);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-tint-text: var(--brand-tint-text);
+
+  --color-gold-accent: var(--gold-accent);
+  --color-gold-bg: var(--gold-bg);
+  --color-gold-text: var(--gold-text);
+  --color-gold-border: var(--gold-border);
+
+  --color-emerald-accent: var(--emerald-accent);
+  --color-emerald-bg: var(--emerald-bg);
+  --color-emerald-text: var(--emerald-text);
+  --color-emerald-border: var(--emerald-border);
+
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* High-contrast accessible focus ring */
+:where(a:any-link, button, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Accessible visually-hidden utility (reveals on focus for skip links) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Theme toggle icon visibility driven purely by color-scheme & meta */
+.theme-icon-light {
+  display: none;
+}
+.theme-icon-dark {
+  display: inline-flex;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-light {
+    display: inline-flex;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-dark {
+    display: none;
+  }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-light {
+  display: inline-flex;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-dark {
+  display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-icon-light {
+  display: none;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-icon-dark {
+  display: inline-flex;
+}
+
+/* Subtle Brazilian tricolor accent bar (color + geometric stripes) */
+.br-accent-bar {
+  background: linear-gradient(
+    90deg,
+    var(--emerald-accent) 0%,
+    var(--emerald-accent) 33.33%,
+    var(--gold-accent) 33.33%,
+    var(--gold-accent) 66.66%,
+    var(--brand) 66.66%,
+    var(--brand) 100%
+  );
+}
+
+/* Gentle idle float for 3D avatar (strictly respects reduced motion) */
+@keyframes avatar-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.avatar-float {
+  animation: avatar-float 5.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .avatar-float {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Windows High Contrast / Forced Colors support */
+@media (forced-colors: active) {
+  :where(a:any-link, button, [tabindex]):focus-visible {
+    outline: 3px solid Highlight;
+  }
+  .card-surface {
+    border: 1px solid CanvasText;
+  }
+  .br-accent-bar {
+    background: CanvasText;
+  }
 }
