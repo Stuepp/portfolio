@@ -13,11 +13,13 @@ export interface StackGroup {
   items: string[];
 }
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const profile = {
   handle: "Stuepp",
   fullName: "Arthur Henrique Cavalcanti",
   email: "arthurh.c@hotmail.com",
-  cvPath: "/cv-arthur-cavalcanti.pdf",
+  cvPath: `${basePath}/cv-arthur-cavalcanti.pdf`,
   location: {
     en: "Florianópolis, SC, Brazil",
     "pt-BR": "Florianópolis, SC, Brasil",
