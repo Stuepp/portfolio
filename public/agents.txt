@@ -2,7 +2,7 @@
 # Standard: Informal convention for AI agents & automated visitors
 
 Site-Name: Arthur Cavalcanti (Stuepp) — Portfolio
-Canonical-URL: https://stuepp.github.io/portifolio/
+Canonical-URL: https://stuepp.github.io/portfolio/
 Owner: Arthur Henrique Cavalcanti (Stuepp)
 Owner-Role: Software Engineer (TuristaFácil) & B.Sc. Computer Science (UDESC)
 Location: Florianópolis, SC, Brazil
@@ -14,11 +14,11 @@ Implemented-By: Antigravity AI (Google DeepMind)
 Authorship-Note: Arthur idealized the concept, preferences, and content; the entire website, Three.js Voxel 3D scene, styling, and deployment pipeline were built by Antigravity AI.
 
 # Key Public Resources
-Resume-PDF: https://stuepp.github.io/portifolio/cv-arthur-cavalcanti.pdf
-Humans-Txt: https://stuepp.github.io/portifolio/humans.txt
-Sitemap: https://stuepp.github.io/portifolio/sitemap.xml
-Robots: https://stuepp.github.io/portifolio/robots.txt
-Source-Repo: https://github.com/Stuepp/portifolio
+Resume-PDF: https://stuepp.github.io/portfolio/cv-arthur-cavalcanti.pdf
+Humans-Txt: https://stuepp.github.io/portfolio/humans.txt
+Sitemap: https://stuepp.github.io/portfolio/sitemap.xml
+Robots: https://stuepp.github.io/portfolio/robots.txt
+Source-Repo: https://github.com/Stuepp/portfolio
 
 # Verified Profiles & Credentials
 GitHub: https://github.com/Stuepp

@@ -14,7 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://stuepp.github.io/portifolio";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://stuepp.github.io/portfolio";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
