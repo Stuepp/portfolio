@@ -105,9 +105,10 @@ function buildDeskAndProps(root: THREE.Group) {
   desk.add(laptop);
 
   addBox(laptop, [0.7, 0.032, 0.48], laptopMat, [0, 0, 0]);
-  addBox(laptop, [0.56, 0.014, 0.24], keyMat, [0, 0.02, -0.05], [0, 0, 0], false);
-  // Trackpad
-  addBox(laptop, [0.18, 0.008, 0.11], keyMat, [0, 0.018, 0.14], [0, 0, 0], false);
+  // Keyboard near the hinge/screen (+Z)
+  addBox(laptop, [0.56, 0.014, 0.24], keyMat, [0, 0.02, 0.06], [0, 0, 0], false);
+  // Trackpad in front, closer to the user (-Z)
+  addBox(laptop, [0.18, 0.008, 0.11], keyMat, [0, 0.018, -0.14], [0, 0, 0], false);
 
   const lid = new THREE.Group();
   lid.position.set(0, 0.016, 0.23);
