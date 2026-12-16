@@ -1,5 +1,9 @@
 # Arthur Cavalcanti (Stuepp) — Portfolio
 
+[![Deploy Portfolio to GitHub Pages](https://github.com/Stuepp/portfolio/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Stuepp/portfolio/actions/workflows/deploy-pages.yml)
+
+**Live:** [stuepp.github.io/portfolio](https://stuepp.github.io/portfolio/)
+
 Personal software engineering portfolio built with **Next.js 16 (App Router)**, **TypeScript (`strict`)**, and **Tailwind CSS v4**.
 
 ## Highlights
